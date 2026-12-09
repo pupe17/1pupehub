@@ -1,0 +1,44 @@
+const spotify='https://open.spotify.com/', amazon='https://www.amazon.com/dp/', hub='https://1pupehub.com/', youtube='https://www.youtube.com/@1PUPE1', shop='https://1pupe.myshopify.com';
+const A=(title,es,en,url,embed,kind)=>({title,detail:[es,en],url,embed,kind});
+const N=(title,es,en)=>A(title,es,en);
+const B=(title,format,code,lang,price)=>A(title,
+    (format==='paper'?'Tapa blanda':'Kindle')+' · '+(lang==='en'?'Inglés':'Español')+' · '+price,
+    (format==='paper'?'Paperback':'Kindle')+' · '+(lang==='en'?'English':'Spanish')+' · '+price,amazon+code);
+const alb=(title,id)=>A(title,'Álbum · Spotify','Album · Spotify',spotify+'album/'+id,spotify+'embed/album/'+id,'spotify');
+const short=(title,id)=>A(title,'Episodio · 9:16','Episode · 9:16','https://www.youtube.com/shorts/'+id,'https://www.youtube-nocookie.com/embed/'+id,'short');
+const soon=(title,es,en)=>({...N(title,es,en),soon:true});
+export const catalog=[
+['music','Música','Music','♫',[
+alb('FUERA DEL GUIÓN','2hd1f8sox4f43wdFCERZle'),alb('DÓNDE ACABE EL PAVIMENTO','4R7w3WAEkVZ2gkDO2I59WH'),
+alb('SABOR A BACANORA','4dSd4xgvsWumPogAqN8Dmv'),A('1PUPE','Perfil de artista','Artist profile',spotify+'artist/5NqlqYu2QfITjG4abxkiSF')]],
+['video','Videos','Videos','▶',[A('SABOR A BACANORA','Video oficial completo · YouTube','Full official video · YouTube','https://www.youtube.com/watch?v=O2fSjMeMEFk','https://www.youtube-nocookie.com/embed/O2fSjMeMEFk','video'),
+A('Beso de media noche','Videoclip oficial · YouTube','Official music video · YouTube','https://www.youtube.com/watch?v=UaVtVT-nCcA','https://www.youtube-nocookie.com/embed/UaVtVT-nCcA','video'),
+A('1PUPE en YouTube','Videos del canal','Channel videos',youtube+'/videos')]],
+['shorts','Shorts','Shorts','▣',[short('¿Quién chingados sabe qué estamos haciendo en este universo?','MsNzXrzG9gc'),short('1PUPE — El libre albedrío','EZmzWyOh-so'),short('Llamé al soporte técnico del universo','TAqQgda8xzs'),A('MULTIVERSO 1PUPE','Todos los Shorts del canal','All channel Shorts',youtube+'/shorts')]],
+['books','Libros','Books','◫',[B('Shattered Veil','paper','B0HT8G85DY','en','US$9.99'),B('Shattered Veil','ebook','B0GLF24DTM','en','US$6.99'),
+B('Velo Fragmentado','paper','B0HSP4PY6C','es','US$9.99'),B('Velo Fragmentado','ebook','B0GTKCJP78','es','US$7.99'),
+B('Cómo engañar al diablo','paper','B0HSMV3JKS','es','US$12.99'),B('Cómo engañar al diablo','ebook','B0HSMWWXVL','es','US$3.99'),soon('How to Trick the Devil','Tapa blanda · Inglés · En revisión','Paperback · English · In review'),soon('How to Trick the Devil','Kindle · Inglés · En revisión','Kindle · English · In review'),soon('Midnight Paws','Tomo 1 · Próximamente','Vol. 1 · Coming soon')]],
+['apps','Apps','Apps','▦',[A('Freq Haven','HemiSync Harmony · Encontrar en el HUB','HemiSync Harmony · Find on the HUB',hub),
+A('Nutrespejo','Encontrar en el HUB','Find on the HUB',hub)]],
+['game','Juego','Game','✦',[A('1PUPE — El Juego','Juego en español · desde US$2','Spanish-language game · from US$2','https://1pupe.itch.io/1pupe-el-juego')]],
+['coin','Meme Coin','Meme Coin','◇',[N('$PHATXRP','Información del proyecto. Los criptoactivos pueden ser volátiles y perder valor. Aquí no se ofrecen compras ni promesas de rendimiento.','Project information. Crypto assets can be volatile and lose value. No purchases or returns are offered here.'),
+A('1PUPE · X','Canal de comunidad de 1PUPE','1PUPE community channel','https://x.com/1PUPE1'),
+A('1PUPE · Telegram','Canal de comunidad de 1PUPE','1PUPE community channel','https://t.me/PUPE1PUPE'),soon('BOOTMURR','Cripto en Solana · Algo se está despertando…','Solana crypto · Something is waking up…')]],
+['nft','NFT','NFT','◈',[N('SkullPupe','Colección digital de 1PUPE. No hay enlace de compra.','1PUPE digital collection. No purchase link.')]],
+['shop','Tienda','Shop','▱',[A('Camiseta YO SOY EL JUEGO V2','Camiseta · Shopify','T-shirt · Shopify',shop+'/products/camiseta-yo-soy-el-juego-v2-1pupe'),
+A('Reality Reset','Cuaderno práctico digital · US$13','Practical digital workbook · US$13',shop+'/products/reality-reset-protocol-001-cuaderno-practico-digital-1pupe'),
+A('FUERA DEL GUIÓN · Bundle digital','El álbum en digital · US$8','The album as a digital bundle · US$8',shop+'/products/fuera-del-guion-bundle-digital-1pupe'),
+A('Tienda 1PUPE','Catálogo completo','Full catalog',shop)]],
+['art','Arte','Art','✧',[N('Arte de Pupe','Pintura abstracta y arte digital de Pupe. La selección de obras no está incluida en esta prueba.','Abstract painting and digital art by Pupe. The selection of artworks is not included in this preview.')]],
+['innovation','Innovación','Innovation','◉',[A('MachinaScout','Conexión independiente de robótica comercial','Independent commercial robotics connection service','https://machinascout.com')]],
+['world','Universo','Universe','∞',[N('Pupe · 1PUPE','Pupe Gómez Coronado es artista, escritor y músico. 1PUPE reúne su obra en música, libros, juegos y arte.','Pupe Gómez Coronado is an artist, writer and musician. 1PUPE brings his music, books, games and art together.'),
+A('Comunidad 1PUPE','Canal de YouTube','YouTube channel',youtube),soon('How to Trick the Devil','Edición en inglés','English edition'),soon('Midnight Paws','Próximamente','Coming soon'),soon('BOOTMURR','Algo se está despertando…','Something is waking up…')]]
+];
+export const socials=[
+['Instagram','IG','https://www.instagram.com/pupegomez/'],
+['Facebook','FB','https://www.facebook.com/profile.php?id=383199925469635'],
+['TikTok','TT','https://www.tiktok.com/@1pupegomez'],['X','X','https://x.com/1PUPE1'],
+['YouTube','YT',youtube],['Spotify','SP',spotify+'artist/5NqlqYu2QfITjG4abxkiSF'],
+['Telegram','TG','https://t.me/PUPE1PUPE'],['Threads','TH','https://www.threads.com/@pupegomez'],
+['Reddit','RD','https://www.reddit.com/user/1PUPE/']
+];

@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="strict-origin-when-cross-origin"><meta name="theme-color" content="#050505"><title>1PUPE Interactive Multiverse</title><meta name="description" content="Explora el Multiverso 1PUPE. Doce brazos, doce caminos."><link rel="preload" href="./scene.webp" as="image"><link href="./style.css" rel="stylesheet"><script type="module" src="./app.js"></script></head>
+<body><main class="scene" id="scene" aria-label="1PUPE Interactive Multiverse">
+<img class="backdrop" src="./scene.webp" alt="" draggable="false">
+<div class="shade" aria-hidden="true"></div>
+<header class="mast"><div class="wordmark"><b>1PUPE</b><span>INTERACTIVE MULTIVERSE</span></div><div class="settings"><span class="badge" id="private">PRUEBA PRIVADA</span><button type="button" class="small" id="lang" aria-label="Change language to English">EN</button><button type="button" class="small" id="access" aria-label="Abrir el menú accesible">☰</button></div></header>
+<h1 class="vh">1PUPE Interactive Multiverse</h1><p class="vh" id="instructions">Selecciona un brazo para explorar. Esc cierra la selección.</p>
+<svg id="wires" aria-hidden="true"></svg>
+<nav class="arms" id="arms" aria-describedby="instructions"></nav>
+<section class="branch" id="branch" hidden aria-labelledby="branchTitle"><header><h2 id="branchTitle"></h2><button type="button" class="cross" id="closeBranch" aria-label="Cerrar">×</button></header><div class="leaves" id="leaves"></div></section>
+<div class="announce vh" role="status" id="announce"></div>
+<footer class="foot"><div class="tag">One System. <span>Infinite Output.</span></div><nav class="socials" id="socials"></nav></footer>
+</main>
+<dialog id="dialog"><header><h2 id="dlgTitle"></h2><button type="button" class="cross" id="closeDialog" aria-label="Cerrar">×</button></header><div id="dlgBody"></div></dialog>
+</body></html>
