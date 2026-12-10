@@ -46,7 +46,6 @@ function position(){
 }
 function render(){
  document.documentElement.lang=tr('es','en');
- $('private').textContent=tr('PRUEBA PRIVADA','PRIVATE PREVIEW');
  $('lang').textContent=tr('EN','ES');$('lang').setAttribute('aria-label',tr('Change language to English','Cambiar idioma a español'));
  $('access').setAttribute('aria-label',tr('Abrir el menú accesible','Open accessible menu'));
  $('instructions').textContent=tr('Selecciona un brazo. Para cerrar, pulsa el mismo brazo o Esc.','Select an arm. To close, select the same arm or press Esc.');
