@@ -23,7 +23,7 @@ A('Nutrespejo','Abrir la app','Open the app','https://muse.ai/s/nutrespejo-nxu6s
 ['game','Juego','Game','✦',[A('1PUPE — El Juego','Juego en español · desde US$2','Spanish-language game · from US$2','https://1pupe.itch.io/1pupe-el-juego'),A('LABERINTO — 1PUPE','Juego 3D · US$4','3D game · US$4','https://1pupe.itch.io/laberinto')]],
 ['coin','Meme Coin','Meme Coin','◇',[A('$PHATXRP','Su historia y su roadmap','Its story and roadmap','phatxrp.html'),
 A('1PUPE · X','Canal de comunidad de 1PUPE','1PUPE community channel','https://x.com/1PUPE1'),
-A('1PUPE · Telegram','Canal de comunidad de 1PUPE','1PUPE community channel','https://t.me/PUPE1PUPE'),soon('BOOTMURR','Cripto en Solana · Algo se está despertando…','Solana crypto · Something is waking up…')]],
+A('1PUPE · Telegram','Canal de comunidad de 1PUPE','1PUPE community channel','https://t.me/PUPE1PUPE'),A('BOOTMURR','Cripto en Solana · Ya está vivo en pump.fun','Solana crypto · Live now on pump.fun','https://1pupehub.com/bootmurr.html')]],
 ['nft','NFT','NFT','◈',[A('SkullPupe','La leyenda de la colección','The legend of the collection','skullpupe.html')]],
 ['shop','Tienda','Shop','▱',[A('Camiseta YO SOY EL JUEGO V2','Camiseta · Shopify','T-shirt · Shopify',shop+'/products/camiseta-yo-soy-el-juego-v2-1pupe'),
 A('Reality Reset','Cuaderno práctico digital · US$13','Practical digital workbook · US$13',shop+'/products/reality-reset-protocol-001-cuaderno-practico-digital-1pupe'),
@@ -32,7 +32,7 @@ A('Tienda 1PUPE','Catálogo completo','Full catalog',shop)]],
 ['art','Arte','Art','✧',[N('Arte de Pupe','Pintura abstracta y arte digital de Pupe. La selección de obras no está incluida en esta prueba.','Abstract painting and digital art by Pupe. The selection of artworks is not included in this preview.')]],
 ['innovation','Innovación','Innovation','◉',[A('MachinaScout','Conexión independiente de robótica comercial','Independent commercial robotics connection service','https://machinascout.com')]],
 ['world','Universo','Universe','∞',[N('Pupe · 1PUPE','Pupe Gómez Coronado es artista, escritor y músico. 1PUPE reúne su obra en música, libros, juegos y arte.','Pupe Gómez Coronado is an artist, writer and musician. 1PUPE brings his music, books, games and art together.'),
-A('Comunidad 1PUPE','Canal de YouTube','YouTube channel',youtube),soon('How to Trick the Devil','Edición en inglés','English edition'),soon('Midnight Paws','Próximamente','Coming soon'),soon('BOOTMURR','Algo se está despertando…','Something is waking up…')]]
+A('Comunidad 1PUPE','Canal de YouTube','YouTube channel',youtube),soon('How to Trick the Devil','Edición en inglés','English edition'),soon('Midnight Paws','Próximamente','Coming soon'),A('BOOTMURR','Ya está vivo en pump.fun','Live now on pump.fun','https://1pupehub.com/bootmurr.html')]]
 ];
 export const socials=[
 ['Instagram','IG','https://www.instagram.com/pupegomez/'],
