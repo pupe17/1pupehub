@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Arte de Pupe — Colección Privada · 1PUPE</title>
+<meta name="description" content="Galería de arte de Pupe: pintura expresionista y abstracta. Colección privada — exhibición únicamente.">
+<style>
+  :root{--green:#39FF14;--bg:#0a0a0a;--panel:#161616;--text:#f2f2f2;--muted:#a9a9a9;--border:#2c2c2c}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--text);font-family:'Segoe UI',system-ui,-apple-system,sans-serif;line-height:1.6;padding:24px 16px 64px}
+  .wrap{max-width:1080px;margin:0 auto}
+  a{color:var(--green)}
+  .back{display:inline-block;margin-bottom:24px;color:var(--muted);text-decoration:none}
+  .back:hover{color:var(--green)}
+  .lang{float:right;background:transparent;border:1px solid var(--green);color:var(--green);border-radius:999px;padding:5px 14px;cursor:pointer;font-size:.85rem;letter-spacing:.08em}
+  h1{font-size:2.4rem;letter-spacing:.05em;line-height:1.1}
+  h1 .g{color:var(--green)}
+  .tagline{color:var(--muted);letter-spacing:.12em;text-transform:uppercase;font-size:.9rem;margin:8px 0 4px}
+  .note{border:1px dashed var(--green);border-radius:12px;padding:14px 18px;margin:20px 0 28px;color:var(--text);background:#101408}
+  .note strong{color:var(--green)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:18px}
+  figure{background:var(--panel);border:1px solid var(--border);border-radius:12px;overflow:hidden}
+  figure img{width:100%;height:260px;object-fit:cover;display:block;cursor:zoom-in}
+  figcaption{padding:10px 14px;font-size:.92rem}
+  figcaption .n{color:var(--green);font-family:'Courier New',monospace;margin-right:6px}
+  #lb{display:none;position:fixed;inset:0;background:rgba(0,0,0,.94);z-index:50;align-items:center;justify-content:center;flex-direction:column;padding:18px}
+  #lb.open{display:flex}
+  #lb img{max-width:94vw;max-height:82vh;border-radius:8px}
+  #lb .cap{color:var(--text);margin-top:14px;font-size:1rem;text-align:center}
+  #lb .x{position:absolute;top:14px;right:22px;color:var(--green);font-size:2rem;cursor:pointer;background:none;border:none}
+  footer{color:var(--muted);font-size:.85rem;margin-top:44px;text-align:center}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="https://1pupehub.com">← 1PUPE Interactive Multiverse</a>
+  <button class="lang" id="langBtn" onclick="toggleLang()">EN</button>
+
+  <h1><span data-es="ARTE DE" data-en="ART BY">ARTE DE</span> <span class="g">PUPE</span></h1>
+  <div class="tagline" data-es="Pintura · Colección privada" data-en="Painting · Private collection">Pintura · Colección privada</div>
+
+  <div class="note" data-es="<strong>Colección privada — exhibición únicamente.</strong> Estas obras no están a la venta. Se escuchan ofertas serias a partir de US$10,000 por obra." data-en="<strong>Private collection — exhibition only.</strong> These works are not for sale. Serious offers from US$10,000 per work will be considered."><strong>Colección privada — exhibición únicamente.</strong> Estas obras no están a la venta. Se escuchan ofertas serias a partir de US$10,000 por obra.</div>
+
+  <div class="grid">
+    <figure><img src="arte/01-toro-rojo.jpg" alt="Toro rojo — PUPE" loading="lazy" onclick="openLB(this)"><figcaption><span class="n">01</span> <span data-es="Toro rojo" data-en="Red Bull">Toro rojo</span></figcaption></figure>
+    <figure><img src="arte/02-cara-ojos-de-pez.jpg" alt="Cara con ojos de pez — PUPE" loading="lazy" onclick="openLB(this)"><figcaption><span class="n">02</span> <span data-es="Cara con ojos de pez" data-en="Face with Fish Eyes">Cara con ojos de pez</span></figcaption></figure>
+    <figure><img src="arte/03-cara-verde.jpg" alt="Cara verde — PUPE" loading="lazy" onclick="openLB(this)"><figcaption><span class="n">03</span> <span data-es="Cara verde" data-en="Green Face">Cara verde</span></figcaption></figure>
+    <figure><img src="arte/05-cara-amarilla.jpg" alt="Cara amarilla — PUPE" loading="lazy" onclick="openLB(this)"><figcaption><span class="n">04</span> <span data-es="Cara amarilla" data-en="Yellow Face">Cara amarilla</span></figcaption></figure>
+    <figure><img src="arte/06-cuadrados.jpg" alt="Cuadrados — PUPE" loading="lazy" onclick="openLB(this)"><figcaption><span class="n">05</span> <span data-es="Cuadrados" data-en="Squares">Cuadrados</span></figcaption></figure>
+    <figure><img src="arte/07-abstracto-ocre.jpg" alt="Abstracto ocre — PUPE" loading="lazy" onclick="openLB(this)"><figcaption><span class="n">06</span> <span data-es="Abstracto ocre" data-en="Ochre Abstract">Abstracto ocre</span></figcaption></figure>
+    <figure><img src="arte/08-cara-azul-horizontal.jpg" alt="Cara azul — PUPE" loading="lazy" onclick="openLB(this)"><figcaption><span class="n">07</span> <span data-es="Cara azul" data-en="Blue Face">Cara azul</span></figcaption></figure>
+    <figure><img src="arte/09-cara-partida.jpg" alt="Cara partida — PUPE" loading="lazy" onclick="openLB(this)"><figcaption><span class="n">08</span> <span data-es="Cara partida" data-en="Split Face">Cara partida</span></figcaption></figure>
+    <figure><img src="arte/10-cara-azul-rosa.jpg" alt="Cara azul y rosa — PUPE" loading="lazy" onclick="openLB(this)"><figcaption><span class="n">09</span> <span data-es="Cara azul y rosa" data-en="Blue and Pink Face">Cara azul y rosa</span></figcaption></figure>
+    <figure><img src="arte/11-calavera-desierto.jpg" alt="Calavera en el desierto — PUPE" loading="lazy" onclick="openLB(this)"><figcaption><span class="n">10</span> <span data-es="Calavera en el desierto" data-en="Skull in the Desert">Calavera en el desierto</span></figcaption></figure>
+    <figure><img src="arte/12-corazon-colgando.jpg" alt="Corazón colgando — PUPE" loading="lazy" onclick="openLB(this)"><figcaption><span class="n">11</span> <span data-es="Corazón colgando" data-en="Hanging Heart">Corazón colgando</span></figcaption></figure>
+    <figure><img src="arte/13-caballero-morado.jpg" alt="El caballero morado — PUPE" loading="lazy" onclick="openLB(this)"><figcaption><span class="n">12</span> <span data-es="El caballero morado" data-en="The Purple Gentleman">El caballero morado</span></figcaption></figure>
+    <figure><img src="arte/14-cara-con-flor.jpg" alt="Cara con flor — PUPE" loading="lazy" onclick="openLB(this)"><figcaption><span class="n">13</span> <span data-es="Cara con flor" data-en="Face with a Flower">Cara con flor</span></figcaption></figure>
+    <figure><img src="arte/15-sombrerero-conejo.jpg" alt="El sombrerero — PUPE" loading="lazy" onclick="openLB(this)"><figcaption><span class="n">14</span> <span data-es="El sombrerero" data-en="The Hatter">El sombrerero</span></figcaption></figure>
+    <figure><img src="arte/16-abstracto-rosa.jpg" alt="Abstracto rosa — PUPE" loading="lazy" onclick="openLB(this)"><figcaption><span class="n">15</span> <span data-es="Abstracto rosa" data-en="Pink Abstract">Abstracto rosa</span></figcaption></figure>
+    <figure><img src="arte/17-cara-ojo-corazon.jpg" alt="El ojo del corazón — PUPE" loading="lazy" onclick="openLB(this)"><figcaption><span class="n">16</span> <span data-es="El ojo del corazón" data-en="The Heart's Eye">El ojo del corazón</span></figcaption></figure>
+    <figure><img src="arte/18-arlequin.jpg" alt="El arlequín — PUPE" loading="lazy" onclick="openLB(this)"><figcaption><span class="n">17</span> <span data-es="El arlequín" data-en="The Harlequin">El arlequín</span></figcaption></figure>
+    <figure><img src="arte/19-cara-roja.jpg" alt="Cara roja — PUPE" loading="lazy" onclick="openLB(this)"><figcaption><span class="n">18</span> <span data-es="Cara roja" data-en="Red Face">Cara roja</span></figcaption></figure>
+    <figure><img src="arte/20-ventanas-negras.jpg" alt="Ventanas negras — PUPE" loading="lazy" onclick="openLB(this)"><figcaption><span class="n">19</span> <span data-es="Ventanas negras" data-en="Black Windows">Ventanas negras</span></figcaption></figure>
+    <figure><img src="arte/21-figura-circulos.jpg" alt="Figura de círculos — PUPE" loading="lazy" onclick="openLB(this)"><figcaption><span class="n">20</span> <span data-es="Figura de círculos" data-en="Figure of Circles">Figura de círculos</span></figcaption></figure>
+    <figure><img src="arte/22-cara-blanco-negro.jpg" alt="Blanco y negro — PUPE" loading="lazy" onclick="openLB(this)"><figcaption><span class="n">21</span> <span data-es="Blanco y negro" data-en="Black and White">Blanco y negro</span></figcaption></figure>
+    <figure><img src="arte/23-payaso.jpg" alt="El payaso — PUPE" loading="lazy" onclick="openLB(this)"><figcaption><span class="n">22</span> <span data-es="El payaso" data-en="The Clown">El payaso</span></figcaption></figure>
+    <figure><img src="arte/24-tacon-y-pez.jpg" alt="El tacón y el pez — PUPE" loading="lazy" onclick="openLB(this)"><figcaption><span class="n">23</span> <span data-es="El tacón y el pez" data-en="The Heel and the Fish">El tacón y el pez</span></figcaption></figure>
+    <figure><img src="arte/25-llave-dorada.jpg" alt="La llave dorada — PUPE" loading="lazy" onclick="openLB(this)"><figcaption><span class="n">24</span> <span data-es="La llave dorada" data-en="The Golden Key">La llave dorada</span></figcaption></figure>
+    <figure><img src="arte/26-cara-lagrima.jpg" alt="La lágrima — PUPE" loading="lazy" onclick="openLB(this)"><figcaption><span class="n">25</span> <span data-es="La lágrima" data-en="The Tear">La lágrima</span></figcaption></figure>
+    <figure><img src="arte/27-cara-blanca.jpg" alt="Cara blanca — PUPE" loading="lazy" onclick="openLB(this)"><figcaption><span class="n">26</span> <span data-es="Cara blanca" data-en="White Face">Cara blanca</span></figcaption></figure>
+    <figure><img src="arte/28-bloques-calidos.jpg" alt="Bloques cálidos — PUPE" loading="lazy" onclick="openLB(this)"><figcaption><span class="n">27</span> <span data-es="Bloques cálidos" data-en="Warm Blocks">Bloques cálidos</span></figcaption></figure>
+    <figure><img src="arte/29-vela.jpg" alt="VELA — PUPE" loading="lazy" onclick="openLB(this)"><figcaption><span class="n">28</span> <span data-es="VELA" data-en="VELA">VELA</span></figcaption></figure>
+    <figure><img src="arte/30-cara-roja-linea.jpg" alt="Cara roja de línea — PUPE" loading="lazy" onclick="openLB(this)"><figcaption><span class="n">29</span> <span data-es="Cara roja de línea" data-en="Red Line Face">Cara roja de línea</span></figcaption></figure>
+    <figure><img src="arte/31-desnudo-abstracto.jpg" alt="Desnudo abstracto — PUPE" loading="lazy" onclick="openLB(this)"><figcaption><span class="n">30</span> <span data-es="Desnudo abstracto" data-en="Abstract Nude">Desnudo abstracto</span></figcaption></figure>
+    <figure><img src="arte/32-interior-flor.jpg" alt="Interior con flor — PUPE" loading="lazy" onclick="openLB(this)"><figcaption><span class="n">31</span> <span data-es="Interior con flor" data-en="Interior with a Flower">Interior con flor</span></figcaption></figure>
+    <figure><img src="arte/33-autorretrato-futurista.jpg" alt="Autorretrato Futurista — PUPE" loading="lazy" onclick="openLB(this)"><figcaption><span class="n">32</span> <span data-es="Autorretrato Futurista" data-en="Futuristic Self-Portrait">Autorretrato Futurista</span></figcaption></figure>
+    <figure><img src="arte/34-pastel-abstracto.jpg" alt="Pastel — PUPE" loading="lazy" onclick="openLB(this)"><figcaption><span class="n">33</span> <span data-es="Pastel" data-en="Pastel">Pastel</span></figcaption></figure>
+    <figure><img src="arte/35-columna-nocturna.jpg" alt="Columna nocturna — PUPE" loading="lazy" onclick="openLB(this)"><figcaption><span class="n">34</span> <span data-es="Columna nocturna" data-en="Night Column">Columna nocturna</span></figcaption></figure>
+    <figure><img src="arte/36-mascara-rectangulo.jpg" alt="La máscara — PUPE" loading="lazy" onclick="openLB(this)"><figcaption><span class="n">35</span> <span data-es="La máscara" data-en="The Mask">La máscara</span></figcaption></figure>
+    <figure><img src="arte/37-cara-enmarcada.jpg" alt="Cara enmarcada — PUPE" loading="lazy" onclick="openLB(this)"><figcaption><span class="n">36</span> <span data-es="Cara enmarcada" data-en="Framed Face">Cara enmarcada</span></figcaption></figure>
+    <figure><img src="arte/38-arbol-formas.jpg" alt="El árbol de las formas — PUPE" loading="lazy" onclick="openLB(this)"><figcaption><span class="n">37</span> <span data-es="El árbol de las formas" data-en="The Tree of Shapes">El árbol de las formas</span></figcaption></figure>
+    <figure><img src="arte/39-dos-perfiles-pastel.jpg" alt="Dos perfiles y un pastel — PUPE" loading="lazy" onclick="openLB(this)"><figcaption><span class="n">38</span> <span data-es="Dos perfiles y un pastel" data-en="Two Profiles and a Cake">Dos perfiles y un pastel</span></figcaption></figure>
+    <figure><img src="arte/40-after-the-show.jpg" alt="After the Show — PUPE" loading="lazy" onclick="openLB(this)"><figcaption><span class="n">39</span> <span data-es="After the Show" data-en="After the Show">After the Show</span></figcaption></figure>
+    <figure><img src="arte/41-cara-arcoiris.jpg" alt="Cara arcoíris — PUPE" loading="lazy" onclick="openLB(this)"><figcaption><span class="n">40</span> <span data-es="Cara arcoíris" data-en="Rainbow Face">Cara arcoíris</span></figcaption></figure>
+    <figure><img src="arte/42-ojos-salmon.jpg" alt="Ojos escondidos — PUPE" loading="lazy" onclick="openLB(this)"><figcaption><span class="n">41</span> <span data-es="Ojos escondidos" data-en="Hidden Eyes">Ojos escondidos</span></figcaption></figure>
+    <figure><img src="arte/43-donde-mano.jpg" alt="Donde — PUPE" loading="lazy" onclick="openLB(this)"><figcaption><span class="n">42</span> <span data-es="Donde" data-en="Donde">Donde</span></figcaption></figure>
+    <figure><img src="arte/44-bench.jpg" alt="Bench — PUPE" loading="lazy" onclick="openLB(this)"><figcaption><span class="n">43</span> <span data-es="Bench" data-en="Bench">Bench</span></figcaption></figure>
+    <figure><img src="arte/45-trazos-negros.jpg" alt="Trazos negros — PUPE" loading="lazy" onclick="openLB(this)"><figcaption><span class="n">44</span> <span data-es="Trazos negros" data-en="Black Strokes">Trazos negros</span></figcaption></figure>
+    <figure><img src="arte/46-espalda-vestido-rojo.jpg" alt="La espalda — PUPE" loading="lazy" onclick="openLB(this)"><figcaption><span class="n">45</span> <span data-es="La espalda" data-en="The Back">La espalda</span></figcaption></figure>
+    <figure><img src="arte/47-cara-flor-amarilla.jpg" alt="Cara con flor amarilla — PUPE" loading="lazy" onclick="openLB(this)"><figcaption><span class="n">46</span> <span data-es="Cara con flor amarilla" data-en="Face with a Yellow Flower">Cara con flor amarilla</span></figcaption></figure>
+    <figure><img src="arte/48-cara-marco-amarillo.jpg" alt="Marco amarillo — PUPE" loading="lazy" onclick="openLB(this)"><figcaption><span class="n">47</span> <span data-es="Marco amarillo" data-en="Yellow Frame">Marco amarillo</span></figcaption></figure>
+    <figure><img src="arte/49-cara-pastel-verde.jpg" alt="Cara verde en pastel — PUPE" loading="lazy" onclick="openLB(this)"><figcaption><span class="n">48</span> <span data-es="Cara verde en pastel" data-en="Green Pastel Face">Cara verde en pastel</span></figcaption></figure>
+    <figure><img src="arte/50-cara-carton.jpg" alt="Cara en cartón — PUPE" loading="lazy" onclick="openLB(this)"><figcaption><span class="n">49</span> <span data-es="Cara en cartón" data-en="Face on Cardboard">Cara en cartón</span></figcaption></figure>
+    <figure><img src="arte/51-composicion-egipcia.jpg" alt="Composición egipcia — PUPE" loading="lazy" onclick="openLB(this)"><figcaption><span class="n">50</span> <span data-es="Composición egipcia" data-en="Egyptian Composition">Composición egipcia</span></figcaption></figure>
+    <figure><img src="arte/52-goggles-mascara.jpg" alt="Goggles y máscara — PUPE" loading="lazy" onclick="openLB(this)"><figcaption><span class="n">51</span> <span data-es="Goggles y máscara" data-en="Goggles and Mask">Goggles y máscara</span></figcaption></figure>
+    <figure><img src="arte/53-mujer-conejo-amarillo.jpg" alt="La mujer y el conejo — PUPE" loading="lazy" onclick="openLB(this)"><figcaption><span class="n">52</span> <span data-es="La mujer y el conejo" data-en="The Woman and the Rabbit">La mujer y el conejo</span></figcaption></figure>
+    <figure><img src="arte/54-linea-cara.jpg" alt="Una sola línea — PUPE" loading="lazy" onclick="openLB(this)"><figcaption><span class="n">53</span> <span data-es="Una sola línea" data-en="A Single Line">Una sola línea</span></figcaption></figure>
+    <figure><img src="arte/55-tres-formas.jpg" alt="Tres formas — PUPE" loading="lazy" onclick="openLB(this)"><figcaption><span class="n">54</span> <span data-es="Tres formas" data-en="Three Forms">Tres formas</span></figcaption></figure>
+    <figure><img src="arte/56-cara-azul-grande.jpg" alt="Cara azul grande — PUPE" loading="lazy" onclick="openLB(this)"><figcaption><span class="n">55</span> <span data-es="Cara azul grande" data-en="Big Blue Face">Cara azul grande</span></figcaption></figure>
+    <figure><img src="arte/57-cara-espirales.jpg" alt="Ojos en espiral — PUPE" loading="lazy" onclick="openLB(this)"><figcaption><span class="n">56</span> <span data-es="Ojos en espiral" data-en="Spiral Eyes">Ojos en espiral</span></figcaption></figure>
+    <figure><img src="arte/04-pupe-con-su-obra.jpg" alt="El artista con su obra — PUPE" loading="lazy" onclick="openLB(this)"><figcaption><span class="n">57</span> <span data-es="El artista con su obra" data-en="The Artist with His Work">El artista con su obra</span></figcaption></figure>
+  </div>
+
+  <footer data-es="© PUPE · 1PUPE — One System. Infinite Output." data-en="© PUPE · 1PUPE — One System. Infinite Output.">© PUPE · 1PUPE — One System. Infinite Output.</footer>
+</div>
+
+<div id="lb" onclick="if(event.target===this)closeLB()">
+  <button class="x" onclick="closeLB()">×</button>
+  <img id="lbImg" src="" alt="">
+  <div class="cap" id="lbCap"></div>
+</div>
+
+<script>
+let lang='es';
+function toggleLang(){
+  lang = lang==='es' ? 'en' : 'es';
+  document.getElementById('langBtn').textContent = lang==='es' ? 'EN' : 'ES';
+  document.querySelectorAll('[data-es]').forEach(el=>{ el.innerHTML = el.dataset[lang]; });
+}
+function openLB(img){
+  const lb=document.getElementById('lb');
+  document.getElementById('lbImg').src=img.src;
+  document.getElementById('lbCap').textContent=img.closest('figure').querySelector('figcaption').textContent.trim();
+  lb.classList.add('open');
+}
+function closeLB(){ document.getElementById('lb').classList.remove('open'); }
+document.addEventListener('keydown',e=>{ if(e.key==='Escape') closeLB(); });
+</script>
+</body>
+</html>
