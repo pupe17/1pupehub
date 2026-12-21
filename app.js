@@ -1,11 +1,11 @@
 import {catalog,socials} from './catalog.js';
 const $=x=>document.getElementById(x);
 const scene=$('scene'),arms=$('arms'),branch=$('branch'),leaves=$('leaves'),wires=$('wires'),dlg=$('dialog');
-let lang=0, active=-1, resume=null, modalItem=null, frame=0;
+let lang=0, active=-1, resume=null, modalItem=null, frame=0, armTag='hub';
 try{lang=localStorage.getItem('onepupe-preview-lang')==='en'?1:0}catch{}
 const tr=(es,en)=>lang?en:es;
 const button=(txt,fn,cls)=>{const b=document.createElement('button');b.type='button';b.textContent=txt;if(cls)b.className=cls;b.addEventListener('click',fn);return b};
-const link=(txt,url)=>{const a=document.createElement('a');a.textContent=txt;a.href=url;a.target='_blank';a.rel='noopener noreferrer';return a};
+const link=(txt,url)=>{const a=document.createElement('a');a.textContent=txt;try{const u=new URL(url);if((u.protocol==='https:'||u.protocol==='http:')&&u.hostname!=='1pupehub.com'&&!u.searchParams.has('utm_source')){u.searchParams.set('utm_source','1pupehub');u.searchParams.set('utm_medium','hub');u.searchParams.set('utm_campaign',armTag);url=u.toString();}}catch{}a.href=url;a.target='_blank';a.rel='noopener noreferrer';return a};
 function rowDetail(el,item,mark){
  const b=document.createElement('span'), t=document.createElement('span'),d=document.createElement('small'),m=document.createElement('span');
  t.textContent=item.title;d.textContent=item.detail[lang];b.append(t,d);m.className='mark';m.textContent=mark;m.setAttribute('aria-hidden','true');
@@ -55,14 +55,14 @@ function render(){
  arms.replaceChildren(...catalog.map((a,i)=>{
  const b=button('',()=>select(i),'arm'),sym=document.createElement('span'),label=document.createElement('b'),end=document.createElement('span');sym.textContent=a[3];sym.className='sig';end.className='sig';end.textContent='·';sym.setAttribute('aria-hidden','true');end.setAttribute('aria-hidden','true');label.textContent=a[lang+1];b.append(sym,label,end);b.id='arm-'+a[0];b.setAttribute('aria-controls','branch');b.setAttribute('aria-expanded',String(active===i));return b;}));
  const sn=$('socials');sn.setAttribute('aria-label',tr('Redes sociales','Social links'));
- sn.replaceChildren(...socials.map(([n,short,url])=>{const a=link(short,url);a.title=n;a.setAttribute('aria-label',n);return a;}));
+ armTag='socials';sn.replaceChildren(...socials.map(([n,short,url])=>{const a=link(short,url);a.title=n;a.setAttribute('aria-label',n);return a;}));armTag='hub';
  if(active>=0)renderBranch(false);position();
 }
 function select(i){
  if(i===active){collapse(true);return}active=i;renderBranch(true);
 }
 function renderBranch(focus){
- const a=catalog[active];scene.dataset.open='true';branch.hidden=false;$('branchTitle').textContent=a[lang+1];
+ const a=catalog[active];armTag=a[0];scene.dataset.open='true';branch.hidden=false;$('branchTitle').textContent=a[lang+1];
  for(const [j,b] of Array.from(arms.children).entries())b.setAttribute('aria-expanded',String(j===active));
  leaves.replaceChildren(...a[4].map(item=>{
   if(item.soon){const d=document.createElement('div');return rowDetail(d,item,tr('PRONTO','SOON'))}
