@@ -61,14 +61,32 @@ function render(){
 function select(i){
  if(i===active){collapse(true);return}active=i;renderBranch(true);
 }
+function leafFor(item){
+ if(item.soon){const d=document.createElement('div');return rowDetail(d,item,tr('PRONTO','SOON'))}
+ if(item.url&&!item.embed){return rowDetail(link('',item.url),item,'●')}
+ const b=button('',()=>showCard(item,b));return rowDetail(b,item,item.embed?'▶':'＋');
+}
+function groupFor(g){
+ const wrap=document.createElement('div');wrap.className='group';
+ const head=button('',()=>toggleGroup(wrap),'leaf ghead');head.setAttribute('aria-expanded','false');
+ const b=document.createElement('span'),t=document.createElement('span'),d=document.createElement('small'),m=document.createElement('span');
+ t.textContent=g.title;d.textContent=g.detail[lang];b.append(t,d);m.className='mark';m.textContent='▸';m.setAttribute('aria-hidden','true');
+ head.append(b,m);
+ const body=document.createElement('div');body.className='gformats';body.hidden=true;
+ body.replaceChildren(...g.items.map(leafFor));
+ wrap.append(head,body);return wrap;
+}
+function toggleGroup(wrap){
+ const head=wrap.querySelector('.ghead'),body=wrap.querySelector('.gformats'),open=!body.hidden;
+ leaves.querySelectorAll('.gformats').forEach(x=>x.hidden=true);
+ leaves.querySelectorAll('.ghead').forEach(x=>x.setAttribute('aria-expanded','false'));
+ if(!open){body.hidden=false;head.setAttribute('aria-expanded','true')}
+ draw();
+}
 function renderBranch(focus){
  const a=catalog[active];armTag=a[0];scene.dataset.open='true';branch.hidden=false;$('branchTitle').textContent=a[lang+1];
  for(const [j,b] of Array.from(arms.children).entries())b.setAttribute('aria-expanded',String(j===active));
- leaves.replaceChildren(...a[4].map(item=>{
-  if(item.soon){const d=document.createElement('div');return rowDetail(d,item,tr('PRONTO','SOON'))}
-  if(item.url&&!item.embed){return rowDetail(link('',item.url),item,'●')}
-  const b=button('',()=>showCard(item,b));return rowDetail(b,item,item.embed?'▶':'＋');
- }));
+ leaves.replaceChildren(...a[4].map(item=>item.group?groupFor(item):leafFor(item)));
  $('announce').textContent=tr('Brazo abierto: ','Arm open: ')+a[lang+1];
  draw();if(focus)(leaves.querySelector('a,button')||$('closeBranch')).focus({preventScroll:true});
 }
