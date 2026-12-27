@@ -39,6 +39,7 @@ A('Shattered Veil — The Hyperlumen Codex (Audiobook)','Audiolibro · Inglés �
 A('Audiolibro — Velo Fragmentado','Audiolibro · Español · 31 secciones · 4 h 29 min · Descarga digital (2 ZIP con MP3) · US$9.99 · Lo paga el comprador','Audiobook · Spanish · 31 sections · 4 h 29 min · Digital download (2 ZIP with MP3) · US$9.99 · Paid by the buyer',shop+'/products/audiolibro-velo-fragmentado'),
 A('Reality Reset','Cuaderno práctico digital · US$13','Practical digital workbook · US$13',shop+'/products/reality-reset-protocol-001-cuaderno-practico-digital-1pupe'),
 A('Camiseta YO SOY EL JUEGO V2','Camiseta · Shopify','T-shirt · Shopify',shop+'/products/camiseta-yo-soy-el-juego-v2-1pupe'),
+A('Hoodie Flamingos Verdes — 1PUPE','Hoodie negro · Tallas S a 5XL · US$49.99 · Lo paga el comprador','Black hoodie · Sizes S to 5XL · US$49.99 · Paid by the buyer',shop+'/products/hoodie-flamingos-verdes-1pupe'),
 A('FUERA DEL GUIÓN · Bundle digital','El álbum en digital · US$8','The album as a digital bundle · US$8',shop+'/products/fuera-del-guion-bundle-digital-1pupe'),
 A('Rompecabezas 1PUPE','Rompecabezas · 10 diseños · US$34.99 · Lo paga el comprador','Puzzles · 10 designs · US$34.99 · Paid by the buyer',shop+'/collections/rompecabezas-1pupe'),
 A('Tienda 1PUPE','Catálogo completo','Full catalog',shop)]],
