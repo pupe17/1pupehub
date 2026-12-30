@@ -23,7 +23,7 @@ G('Cómo engañar al diablo','Español · Tapa blanda · Kindle · Audiolibro','
 G('How to Trick the Devil','Inglés · Tapa blanda · Kindle','English · Paperback · Kindle',[B('How to Trick the Devil','paper','B0HY2TX8B1','en','US$12.99'),B('How to Trick the Devil','ebook','B0HXZXPWM4','en','US$6.99')]),
 G('El Código Oculto','Español · Tapa blanda · Kindle','Spanish · Paperback · Kindle',[B('El Código Oculto','paper','B0HY1DZHCM','es','US$9.99'),B('El Código Oculto','ebook','B0HY15TDVK','es','US$6.99')]),
 G('The Hidden Code','Inglés · Tapa blanda · Kindle','English · Paperback · Kindle',[B('The Hidden Code','paper','B0HY11XMX9','en','US$9.99'),B('The Hidden Code','ebook','B0HY1BF2Y2','en','US$6.99')]),
-G('Midnight Paws — Tomo 1','Español · Kindle','Spanish · Kindle',[B('Midnight Paws — Tomo 1','ebook','B0HV1XQW3L','es','US$2.99')]),
+G('Midnight Paws — Tomo 1','Español · Tapa blanda · Kindle','Spanish · Paperback · Kindle',[B('Midnight Paws — Tomo 1','paper','B0HXPS8383','es','US$9.99'),B('Midnight Paws — Tomo 1','ebook','B0HV1XQW3L','es','US$2.99')]),
 G('Midnight Paws — Mission Ankh-9','Inglés · Kindle','English · Kindle',[B('Midnight Paws — Mission Ankh-9','ebook','B0HVVV4L1R','en','US$2.99')]),
 G('Midnight Paws — La Señal Hundida','Español · Kindle','Spanish · Kindle',[B('Midnight Paws — La Señal Hundida','ebook','B0HTZQJT25','es','US$2.99')]),
 G('Midnight Paws — The Sunken Signal','Inglés · Kindle','English · Kindle',[B('Midnight Paws — The Sunken Signal','ebook','B0HX5WNTS7','en','US$2.99')]),
